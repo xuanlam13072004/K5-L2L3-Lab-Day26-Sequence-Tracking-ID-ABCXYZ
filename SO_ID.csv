@@ -10,3 +10,8 @@ gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 9,Pedestrian,cum nguoi x~36 y~-3.8,0,4,1
 10,Pedestrian,cum nguoi x~36 y~-4.6,0,4,1
 11,Pedestrian,cum nguoi x~36 y~-5.3,0,4,1
+12,Pedestrian,nguoi ben phai (21.9;8.6) - F0-F4 thuoc khuc STT 1 chua co gid,4,9,2
+13,Pedestrian,nguoi ben phai (21.9;8.0) - F0-F4 thuoc khuc STT 1 chua co gid,4,9,2
+15,Cyclist,nguoi di xe dap (25.5;4.2) - F0-F4 thuoc khuc STT 1 chua co gid,4,9,2
+16,Pedestrian,nguoi dung rieng (21.0;-9.1),5,9,2
+17,Van,xe lon ben phai (33.0;3.5),5,9,2

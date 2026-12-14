@@ -9,3 +9,5 @@
 | 5 | F12, cụm người đi bộ bên phải, x ≈ 15–16, y = -5,2 đến -8,3 | Gán mấy khối? | 5 khối, mỗi người một cuboid, không gộp. | Nguyễn Bình Anh |
 | 6 | Mọi frame, vật đứng trên vỉa hè | Đáy cuboid đặt ở đâu? | Đáy chạm đúng mặt vỉa hè ngay dưới chân vật, không kéo xuống mặt đường. | Nguyễn Bình Anh |
 | 7 | Mọi frame, người đi bộ đang bước | Khối ôm cả sải chân hay chỉ thân người? | Ôm cả sải chân ở frame người đang bước, theo cách gán khúc của người 1 (frame 0–4). Các khúc khác và frame gối làm theo cách này. | Nguyễn Xuân Lam |
+| 8 | Phase 2, `gid` 12, 13, 15 (Pedestrian phải ≈(21,9; 8,0) và (21,9; 8,6), Cyclist ≈(25,5; 4,2)) | Cấp `gid` từ frame nào? | Cấp bắt đầu từ F4. Ba vật này có mặt từ F0 nhưng khúc F0–F4 của STT 1 chưa nối Track nên chưa có `gid`; khúc sau nối tiếp từ F4 trở đi. | Nguyễn Bình Anh |
+| 9 | `SO_ID.csv`, số 14 | Có dùng `gid` 14 không? | Để trống. Số 14 không gán cho vật nào, các `gid` đã cấp là 1–13 và 15–17; không dồn lại số để tránh lệch với Track đã có. | Nguyễn Bình Anh |

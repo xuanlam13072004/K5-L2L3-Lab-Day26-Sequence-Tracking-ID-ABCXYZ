@@ -8,3 +8,4 @@
 | 4 | F12, xe ≈(30,3; 3,5), kích thước 4,4 × 1,85 × 1,95 m | Lớp Car hay Van? | Van. Cao khoảng 1,95 m tính từ mặt đường, vượt chiều cao sedan (Car 1,5 m). | Nguyễn Bình Anh |
 | 5 | F12, cụm người đi bộ bên phải, x ≈ 15–16, y = -5,2 đến -8,3 | Gán mấy khối? | 5 khối, mỗi người một cuboid, không gộp. | Nguyễn Bình Anh |
 | 6 | Mọi frame, vật đứng trên vỉa hè | Đáy cuboid đặt ở đâu? | Đáy chạm đúng mặt vỉa hè ngay dưới chân vật, không kéo xuống mặt đường. | Nguyễn Bình Anh |
+| 7 | Mọi frame, người đi bộ đang bước | Khối ôm cả sải chân hay chỉ thân người? | Ôm cả sải chân ở frame người đang bước, theo cách gán khúc của người 1 (frame 0–4). Các khúc khác và frame gối làm theo cách này. | Nguyễn Xuân Lam |

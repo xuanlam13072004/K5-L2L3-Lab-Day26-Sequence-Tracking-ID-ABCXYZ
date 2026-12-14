@@ -15,3 +15,5 @@ gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 15,Cyclist,nguoi di xe dap (25.5;4.2) - F0-F4 thuoc khuc STT 1 chua co gid,4,9,2
 16,Pedestrian,nguoi dung rieng (21.0;-9.1),5,9,2
 17,Van,xe lon ben phai (33.0;3.5),5,9,2
+18,Car,xe phia xa ben trai,9,15,3
+19,Pedestrian,nguoi di mot minh,10,15,3

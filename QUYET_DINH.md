@@ -11,3 +11,6 @@
 | 7 | Mọi frame, người đi bộ đang bước | Khối ôm cả sải chân hay chỉ thân người? | Ôm cả sải chân ở frame người đang bước, theo cách gán khúc của người 1 (frame 0–4). Các khúc khác và frame gối làm theo cách này. | Nguyễn Xuân Lam |
 | 8 | Phase 2, `gid` 12, 13, 15 (Pedestrian phải ≈(21,9; 8,0) và (21,9; 8,6), Cyclist ≈(25,5; 4,2)) | Cấp `gid` từ frame nào? | Cấp bắt đầu từ F4. Ba vật này có mặt từ F0 nhưng khúc F0–F4 của STT 1 chưa nối Track nên chưa có `gid`; khúc sau nối tiếp từ F4 trở đi. | Nguyễn Bình Anh |
 | 9 | `SO_ID.csv`, số 14 | Có dùng `gid` 14 không? | Để trống. Số 14 không gán cho vật nào, các `gid` đã cấp là 1–13 và 15–17; không dồn lại số để tránh lệch với Track đã có. | Nguyễn Bình Anh |
+| 10 | F9, vật thể đi qua frame gối 9 từ khúc 4–9 sang 9–15 | Dùng lại `gid` cũ hay cấp `gid` mới? | Giữ nguyên `gid` cũ đã có ở khúc trước, không cấp số mới và không tạo dòng trùng trong `SO_ID.csv`. | Lê Quang Vinh |
+| 11 | F9–F15, vật thể bị che khuất tạm thời ở một số frame trên point cloud | Gắn cờ gì khi gộp Track? | Vẫn giữ chung một Track và bật `Occluded` (`Q` hoặc `/`) ở các frame bị che thay vì ngắt ID. | Lê Quang Vinh |
+| 12 | F15, vật thể đi tiếp sang frame gối 15 nối với khúc 15–24 | Đồng bộ `gid` với STT 4 thế nào? | Giữ nguyên `gid` hiện tại ở frame 15 và đối chiếu trực tiếp với STT 4 để khúc 15–24 dùng đúng số `gid` này. | Lê Quang Vinh |
